@@ -1,0 +1,25 @@
+.card {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 1.25rem;
+  transition: border-color 0.2s;
+}
+
+.card:hover { border-color: #3f3f46; }
+
+.card-icone {
+  display: inline-flex;
+  color: var(--texto-suave);
+}
+
+.card-titulo {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card-descricao {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}

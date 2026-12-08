@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  color-scheme: dark;
+  --fundo: #09090b;
+  --superficie: #18181b;
+  --borda: #27272a;
+  --texto: #f4f4f5;
+  --texto-suave: #a1a1aa;
+  --texto-fraco: #71717a;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+.section-title {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--texto-fraco);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 2.5rem 0 1rem;
+}
+
+.section-title:first-child { margin-top: 0; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.icone {
+  width: 20px;
+  height: 20px;
+}
